@@ -21,9 +21,9 @@ driver = webdriver.Chrome()
 driver.get("https://mtc.e-staffing.ne.jp/000_002.cfm")
 
 # 書き換えてください
-comp_id = "altx2023"
-user_id = "2204003"
-user_pw = "Shota2506"
+comp_id = ""
+user_id = ""
+user_pw = ""
 
 month_tag = "2025/09"
 week_tag = "16～末"
